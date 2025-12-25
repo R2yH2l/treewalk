@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="treewalk/treewalk.vcxproj" Id="26fa4e1d-7a00-465d-9684-3be3577d7c74" />
+</Solution>
